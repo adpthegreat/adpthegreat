@@ -10,7 +10,7 @@ Personal project highlights:
 - [poise finance](https://github.com/adpthegreat/poise-finance) basket/index tokens on solana with rebalancing 
 
 Notes and articles:
- #### Writings from the crust of rust series by jon gjenset
+ #### Writings from the crust of rust series by jon gjengset
 - [Atomics and Memory Ordering](https://github.com/adpthegreat/A-Lot-Of-Crust/tree/main/atomics_and_memory_ordering)
 - [Async and Await](https://github.com/adpthegreat/A-Lot-Of-Crust/tree/main/async_and_await) 
 - [Channels](https://github.com/adpthegreat/A-Lot-Of-Crust/tree/main/channels)
